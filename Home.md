@@ -1,4 +1,4 @@
-# Simple Stock System Application
+# Simple Stock System Application - Spring Boot
 
 The project is a basic POC for a very simple stock system. Is written in Java Spring Boot based on the Java POC project from [https://github.com/accexpert/simple-stocks-system/wiki](https://github.com/accexpert/simple-stocks-system/wiki)
 
